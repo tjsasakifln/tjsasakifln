@@ -1,8 +1,8 @@
 # Tiago Sasaki
 
-**Engineering software developer · Rust · Python · TypeScript · BIM, structural & construction tech**
+**Civil engineer and domain expert who builds software products for engineering and construction**
 
-Civil engineer (University of São Paulo, USP/EESC) with postgraduate studies in Data Science and AI. I build software for engineering and construction: BIM modeling, structural design tooling, construction management, procurement intelligence and the AI tooling around them.
+I am not a traditional software developer. I am a civil engineer (University of São Paulo, USP/EESC, with postgraduate studies in Data Science and AI) who knows the day-to-day problems of engineering firms, contractors and public works first-hand, and I turn them into working software: BIM and structural design tools, construction management, procurement intelligence and AI integrations.
 
 📍 Florianópolis, Brazil (UTC−3) · **Open to remote roles and contract work with international teams**
 
@@ -10,13 +10,18 @@ Civil engineer (University of São Paulo, USP/EESC) with postgraduate studies in
 
 ---
 
-## How I work: one engineer, many agents, human review
+## How I build
 
-I run several AI coding agents in parallel across my projects, every day. I set the scope, specs and acceptance criteria, then review and validate what comes back before it is merged. The activity graph is high because of that throughput. Every change still goes through issues, PRs, tests and CI, and a person (me) decides what ships.
+**I own the problem and the solution; AI agents write most of the code.**
 
-I built [**Devflow**](https://github.com/tjsasakifln/devflow) ([npm](https://www.npmjs.com/package/@tjsasakinpm/devflow)) to make that process auditable: pre-PR risk reports, evidence checks and guardrails for AI-generated changes.
+1. **Identify the need.** Every product here starts from a problem I have seen in real engineering work: structural design, site management, public tenders, valuation reports.
+2. **Specify it.** I translate the domain (codes and standards, calculations, workflows, edge cases) into scope, issues and acceptance criteria precise enough for an agent to implement.
+3. **Build with agents in parallel.** I run several AI coding agents at once across projects, every day of the week. That is why the activity graph is so dense.
+4. **Validate the solution, not the keystrokes.** Every change goes through PRs, tests and CI, and I check that the result is correct *as engineering*, which is the part an agent or a generalist developer cannot verify.
 
-What this means for a team: I can take a domain-heavy problem (engineering standards, public data, BIM), turn it into specs an agent can implement, and keep quality under control while delivering much faster than a single developer would.
+I built [**Devflow**](https://github.com/tjsasakifln/devflow) ([npm](https://www.npmjs.com/package/@tjsasakinpm/devflow)) to make this process auditable: pre-PR risk reports, evidence checks and guardrails for AI-generated changes.
+
+What this means for a team: a single person who can go from "this is what engineers actually need" to a tested product, without a long hand-off chain between domain experts, product managers and developers.
 
 ## Selected work
 
@@ -34,7 +39,7 @@ Also in production: a procurement-intelligence pipeline (Python, PostgreSQL 17, 
 
 ## Where I fit
 
-- **Construction tech / AEC software:** BIM, IFC, structural and MEP workflows, interoperability
-- **Engineering-domain software:** turning codes, standards and calculations into testable software
-- **AI engineering:** MCP servers, agent workflows, governance and evaluation of AI-generated code
-- **Solutions / product engineering** for AEC and GovTech products
+- **Domain lead / product engineer for AEC and construction tech:** defining what to build and verifying it is right
+- **Solutions engineering** for BIM, structural, construction-management and GovTech products
+- **Technical product management** where engineering knowledge is the bottleneck
+- **AI-native product building:** MCP servers, agent workflows and governance of AI-generated code
